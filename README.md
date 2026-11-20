@@ -54,7 +54,7 @@ Hoje meu foco é **desenvolvimento backend**, com **Python** e **integração co
 <img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap" alt="Linguagens e Frontend" />
 
 **Banco de Dados**<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Banco de dados" />
+<img src="https://skillicons.dev/icons?i=postgres" alt="Banco de dados" />
 
 **Contêineres e DevOps**<br>
 <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
