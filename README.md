@@ -3,11 +3,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Arthur%20Andriws&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Computer%20Scientist%20%7C%20Software%20Enginner&descAlignY=58" alt="Banner Arthur Andriws" />
 </div>
 
----
+<br>
 
 ## 👨‍🎓 Sobre mim
 
 Sou **mineiro**, tenho **20 anos** e sou apaixonado por tecnologia. Depois de passar pelo **Colégio Tiradentes**, mergulhei na **Ciência da Computação na UNIPAC**. O que começou como curiosidade virou um interesse real, que só cresce a cada nova possibilidade que descubro na área.
+<br><br>
 <div align="center">
 <img src="https://img.shields.io/badge/Minas_Gerais-Brasil-009C3B?style=for-the-badge" alt="Minas Gerais" />
 <img src="https://img.shields.io/badge/UNIPAC-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-1f6feb?style=for-the-badge" alt="UNIPAC" />
@@ -15,9 +16,11 @@ Sou **mineiro**, tenho **20 anos** e sou apaixonado por tecnologia. Depois de pa
 
 </div>  
 
----
+<br>
 
 ## 📱 Contato
+
+<br><br>
 
 <div align="center">
   <a href="https://discord.com/users/623867643035648000">
@@ -36,7 +39,7 @@ Sou **mineiro**, tenho **20 anos** e sou apaixonado por tecnologia. Depois de pa
   
 </div>
 
----
+<br>
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -67,7 +70,7 @@ Sou **mineiro**, tenho **20 anos** e sou apaixonado por tecnologia. Depois de pa
 
 </div>
 
----
+<br>
 
 ## 🚀 Projetos
 
