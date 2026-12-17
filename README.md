@@ -1,13 +1,9 @@
 <!-- ===================== CABEÇALHO ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Arthur%20Andriws&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Computer%20Scientist%20%7C%20Dev%20Backend&descAlignY=58" alt="Banner Arthur Andriws" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Arthur%20Andriws&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Computer%20Scientist%20%7C%20Software%20Enginner&descAlignY=58" alt="Banner Arthur Andriws" />
 
-<a href="https://github.com/arthurandriws-ctrl">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=7289DA&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+o+Arthur;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Backend+%7C+Python+%7C+IA+aplicada" alt="Typing SVG" />
-</a>
-
-<br><br>
+<br>
 
 <img src="https://img.shields.io/badge/Minas_Gerais-Brasil-009C3B?style=for-the-badge" alt="Minas Gerais" />
 <img src="https://img.shields.io/badge/UNIPAC-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-1f6feb?style=for-the-badge" alt="UNIPAC" />
@@ -20,8 +16,6 @@
 ## 👨‍🎓 Sobre mim
 
 Sou **mineiro**, tenho **20 anos** e sou apaixonado por tecnologia. Depois de passar pelo **Colégio Tiradentes**, mergulhei na **Ciência da Computação na UNIPAC**. O que começou como curiosidade virou um interesse real, que só cresce a cada nova possibilidade que descubro na área.
-
-Hoje meu foco é **desenvolvimento backend**, com **Python** e **integração com IA** para construir ferramentas que realmente ajudam as pessoas.
 
 ---
 
@@ -51,16 +45,16 @@ Hoje meu foco é **desenvolvimento backend**, com **Python** e **integração co
 <div align="center">
 
 **Linguagens e Frontend**<br>
-<img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap" alt="Linguagens e Frontend" />
+<img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap,react" alt="Linguagens e Frontend" />
 
 **Banco de Dados**<br>
-<img src="https://skillicons.dev/icons?i=postgres" alt="Banco de dados" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="Banco de dados" />
 
 **Contêineres e DevOps**<br>
 <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
 
 **Versionamento e IDEs**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,angular" alt="Git, GitHub e IDEs" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e IDEs" />
 
 **Inteligência Artificial**<br>
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
